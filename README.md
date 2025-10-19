@@ -441,6 +441,27 @@ For support or questions, please reach out via email at [**email**](danielrabi12
 
 ---
 
+## 📄 Resume — Academic Projects (Snippet)
+
+### AchievementsAPI — RESTful backend for achievement systems
+**Tech:** Node.js · Express · MongoDB · AWS S3 · API keys
+
+- Designed and shipped a production-ready REST API for achievements, lists, players, and API-key verification, with clear endpoint documentation.
+- Implemented secure API‑key authentication with scoped access per list, plus robust validation and error handling.
+- Integrated AWS S3 for server-side image uploads and standardized media handling for clients.
+- Delivered a lightweight portal and docs (Next.js + Chakra UI) to manage lists and guide SDK integration; deployed at `https://achievementapi.onrender.com`.
+- Tuned responses and data access patterns to handle concurrent requests reliably.
+
+### AchievementsSDK — Android library for game achievements
+**Tech:** Java · Android SDK · REST API · JitPack
+
+- Built an intuitive SDK for player management, progress tracking, and achievement display, including a built‑in DialogFragment UI.
+- Implemented a network layer with error handling and remote sync against AchievementsAPI using API‑key authentication.
+- Published for easy Gradle consumption via JitPack (`com.github.Jaunger:AchievementSDK:1.0.5`) and provided step‑by‑step developer docs.
+- Added flexible configuration for theming and media, ensuring smooth drop‑in integration with standard Android components.
+
+---
+
 ## 💡 Acknowledgments
 
 AchievementsAPI was built using the following technologies:
